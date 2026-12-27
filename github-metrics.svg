@@ -34,15 +34,15 @@
       </div>
 
 <pre><div class="stdin"><span class="ps1-path">gracefullight@metrics</span>:<span class="ps1-location">~</span>$ whoami</div><div class="stdout"><b>Eunkwang Shin</b> registered=11y, uid=3683, gid=12
-  contributed to 89 repositories <b><span style="color:#9be9a8">#</span><span style="color:#9be9a8">#</span><span style="color:#9be9a8">#</span><span style="color:#9be9a8">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#30a14e">#</span><span style="color:#30a14e">#</span><span style="color:#216e39">#</span><span style="color:#30a14e">#</span></b>
+  contributed to 89 repositories <b><span style="color:#9be9a8">#</span><span style="color:#9be9a8">#</span><span style="color:#9be9a8">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#40c463">#</span><span style="color:#30a14e">#</span><span style="color:#30a14e">#</span><span style="color:#216e39">#</span><span style="color:#30a14e">#</span><span style="color:#30a14e">#</span></b>
   followed by <b>129</b> users
 </div>
 <div class="stdin"><span class="ps1-path">gracefullight@metrics</span>:<span class="ps1-location">~</span>$ git status</div><div class="stdout"><b>Recent activity</b>
-  <b>22164</b> commits
-  <b>   60</b> pull requests reviewed
-  <b> 2959</b> pull requests opened
+  <b>22349</b> commits
+  <b>   61</b> pull requests reviewed
+  <b> 3082</b> pull requests opened
   <b>   20</b> issues opened
-  <b>  373</b> issue comments
+  <b>  375</b> issue comments
 </div>
 <div class="stdin"><span class="ps1-path">gracefullight@metrics</span>:<span class="ps1-location">~</span>$ locale</div><div class="stdout"><b>TYPESCRIPT  </b> [##############      ] 67.28%
 <b>PYTHON      </b> [###                 ] 14.50%
@@ -679,15 +679,15 @@
                       <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.299531981279251 0,1.2995319812792512 z"/>
                       <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.2995319812792512 1.7,2.299531981279251 z"/>
                     </g>
-                    <g transform="translate(-6.8, 9.840873634945398)">
+                    <g transform="translate(-6.8, 9.850234009360374)">
                       <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                      <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.159126365054602 0,1.1591263650546022 z"/>
-                      <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1591263650546022 1.7,2.159126365054602 z"/>
+                      <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.149765990639626 0,1.1497659906396256 z"/>
+                      <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1497659906396256 1.7,2.149765990639626 z"/>
                     </g>
-                    <g transform="translate(-8.5, 10.110764430577223)">
+                    <g transform="translate(-8.5, 10.101404056162247)">
                       <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                      <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8892355694227767 0,1.889235569422777 z"/>
-                      <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.889235569422777 1.7,2.8892355694227767 z"/>
+                      <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8985959438377535 0,1.8985959438377535 z"/>
+                      <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8985959438377535 1.7,2.8985959438377535 z"/>
                     </g>
                     <g transform="translate(-10.2, 11.878315132605305)">
                       <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -879,15 +879,15 @@
                       <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8143525741029642 0,1.8143525741029642 z"/>
                       <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8143525741029642 1.7,2.8143525741029642 z"/>
                     </g>
-                    <g transform="translate(-3.4, 7.316692667706708)">
+                    <g transform="translate(-3.4, 7.326053042121686)">
                       <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                      <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6833073322932917 0,1.6833073322932917 z"/>
-                      <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6833073322932917 1.7,2.6833073322932917 z"/>
+                      <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6739469578783153 0,1.6739469578783153 z"/>
+                      <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6739469578783153 1.7,2.6739469578783153 z"/>
                     </g>
-                    <g transform="translate(-5.1, 7.62402496099844)">
+                    <g transform="translate(-5.1, 7.614664586583464)">
                       <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                      <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.3759750390015597 0,2.3759750390015597 z"/>
-                      <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.3759750390015597 1.7,3.3759750390015597 z"/>
+                      <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.385335413416537 0,2.385335413416537 z"/>
+                      <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.385335413416537 1.7,3.385335413416537 z"/>
                     </g>
                     <g transform="translate(-6.8, 8.090483619344774)">
                       <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -968,9 +968,14 @@
                       <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                       <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,8 0,7 z"/>
                       <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,7 1.7,8 z"/>
+                    </g>
+                    <g transform="translate(-10.2, 8.66770670826833)">
+                      <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                      <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.332293291731669 0,4.332293291731669 z"/>
+                      <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.332293291731669 1.7,5.332293291731669 z"/>
                     </g></g></g></svg></div>
-<b>  181</b> consecutive days with commits
-<b>~92.23</b> commits per day in average
+<b>  182</b> consecutive days with commits
+<b>~93.68</b> commits per day in average
 </div>
 
 
